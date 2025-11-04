@@ -1,0 +1,63 @@
+# === Java build ===
+*.class
+*.jar
+*.war
+*.ear
+
+# === Bytecode output directory named "bytecode" ===
+# For this task include generated .class files
+!/bytecode/
+!/bytecode/*.class
+# Exclude everything else in bytecode directory
+/bytecode/*
+
+#Also include files in "resources" folder generated for this task
+!/resources/
+!person.ser
+!*.txt
+!config.properties
+# Exclude everything else in resources directory
+/resources/*
+
+# === Logs and temporary files ===
+*.log
+*.tmp
+*.bak
+*.swp
+
+# === macOS system files ===
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# === IDE settings ===
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# VSCode
+.vscode/
+
+# === Build tools ===
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+
+# === Others ===
+# Ignore compiled text files or generated data
+*.old
+
+# === Optional: backup folders ===
+# (Uncomment if you create test or temp dirs)
+# /test-output/
+# /temp/
