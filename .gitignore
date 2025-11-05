@@ -8,8 +8,7 @@
 # For this task include generated .class files
 !/bytecode/
 !/bytecode/*.class
-# Exclude everything else in bytecode directory
-/bytecode/*
+
 
 #Also include files in "resources" folder generated for this task
 !/resources/
