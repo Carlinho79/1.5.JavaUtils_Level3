@@ -50,14 +50,10 @@ D level1 - 2025-10-27 22:48:52
 ### ▶️ Ejecución
 
 Compilación:
-```bash
-javac -d bytecode src/level1/app/*.java src/level1/utils/*.java
-```
+`javac -d bytecode src/level1/app/*.java src/level1/utils/*.java`
 
 Ejecución:
-```bash
-java -cp bytecode level1.app.Main
-```
+`java -cp bytecode level1.app.Main`
 
 El programa mostrará las opciones y pedirá por consola el directorio de entrada a ser leído y la ruta y nombre del fichero .TXT a crear.
 
@@ -84,6 +80,7 @@ target.file=resources/tree_configured.txt
 
 ### 📘 Ejemplo de salida
 Igual que en el nivel anterior, pero los datos de entrada se leen automáticamente desde el archivo `config.properties`.
+```
 [D] level1
     [D] app
         [F] Main.class
@@ -104,17 +101,15 @@ Igual que en el nivel anterior, pero los datos de entrada se leen automáticamen
         [F] Main.class
     [D] utils
         [F] Encryptor.class
+```
 
 ### ▶️ Ejecución
 Compilación:
-```bash
-javac -d bytecode src/level2/app/*.java src/level2/utils/*.java
-```
+`javac -d bytecode src/level2/app/*.java src/level2/utils/*.java`
 
 Ejecución:
-```bash
-java -cp bytecode level2.app.Main
-```
+`java -cp bytecode level2.app.Main`
+
 
 ---
 
@@ -145,14 +140,10 @@ String decryptedFile = "resources/decrypted_tree.txt";
 ### ▶️ Ejecución
 
 Compilación:
-```bash
-javac -d bytecode src/level3/app/*.java src/level3/utils/*.java
-```
+`javac -d bytecode src/level3/app/*.java src/level3/utils/*.java`
 
 Ejecución:
-```bash
-java -cp bytecode level3.app.Main
-```
+`java -cp bytecode level3.app.Main`
 
 ### 📄 Resultado esperado
 1. Se genera un fichero encriptado:  
@@ -215,5 +206,8 @@ Además de practicar el manejo de ficheros, introduce principios de **abstracci�
 
 ---
 
-✍️ *Autor: Carlos Alberto Garzón Bedoya  
-📚 *Curso Java Backend – IT Academy*
+## 👩‍💻 Autor
+**Nom:** *Carlos Alberto Garzón Bedoya*  
+**Curs:** Java Backend - IT Academy  
+**Sprint:** 1. Tasca 5 — JavaUtils
+
