@@ -1,0 +1,20 @@
+[D] level1
+    [D] app
+        [F] Main.class
+    [D] model
+        [F] Exercise1.class
+        [F] Exercise2.class
+        [F] Exercise3.class
+        [F] Exercise4.class
+        [F] Exercise5.class
+        [F] e5_Person.class
+[D] level2
+    [D] app
+        [F] Main.class
+    [D] utils
+        [F] ConfigurableDirectorySaver.class
+[D] level3
+    [D] app
+        [F] Main.class
+    [D] utils
+        [F] Encryptor.class

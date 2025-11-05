@@ -17,8 +17,7 @@
 !*.txt
 !config.properties
 !*.aes
-# Exclude everything else in resources directory
-/resources/*
+
 
 # === Logs and temporary files ===
 *.log
